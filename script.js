@@ -90,87 +90,87 @@ const translations = {
     },
     pl: {
         nav: {
-            home: "Strona główna",
-            about: "Dlaczego my",
+            home: "Start",
+            about: "Dlaczego Bluecharm",
             services: "Wycieczki i kursy",
             booking: "Zarezerwuj"
         },
         hero: {
-            subtitle: "Odkryj nurkowanie w Hurghadzie",
-            title1: "Ciesz się podwodnym",
-            title2: "Doświadczeniem",
-            description: "Profesjonalna firma nurkowa w Hurghadzie. Prezentujemy wycieczki i kursy nurkowania z łatwą rezerwacją.",
-            viewCourses: "Zobacz kursy / wycieczki",
-            bookNow: "Zarezerwuj teraz"
+            subtitle: "Odkryj podwodny świat Morza Czerwonego",
+            title1: "Nurkowanie i snorkeling",
+            title2: "w Hurghadzie",
+            description: "Bluecharm Diving Center zabierze Cię pod wodę w Hurghadzie: nurkowanie próbne, nurkowania z łodzi, snorkeling i kursy PADI. Rezerwacja przez WhatsApp.",
+            viewCourses: "Zobacz wycieczki i kursy",
+            bookNow: "Zarezerwuj"
         },
         about: {
-            tagline: "Dlaczego my",
-            title1: "Profesjonalne usługi",
-            title2: "Nurkowania",
-            description: "Położony w Hurghadzie, Bluecharm oferuje niezapomniane podwodne doświadczenie na Morzu Czerwonym. Odkryj piękno życia morskiego z naszym zespołem ekspertów.",
+            tagline: "Dlaczego Bluecharm",
+            title1: "Profesjonalne nurkowanie",
+            title2: "na Morzu Czerwonym",
+            description: "Bluecharm Diving Center działa w Hurghadzie i organizuje nurkowanie oraz snorkeling na Morzu Czerwonym. Z naszym doświadczonym zespołem odkryjesz bogactwo podwodnego życia.",
             features: [
                 "Certyfikowani instruktorzy PADI",
                 "Małe grupy",
-                "Najlepsze miejsca nurkowe w Hurghadzie",
-                "Wysokiej jakości sprzęt",
-                "Lata doświadczenia"
+                "Najlepsze miejsca nurkowe w okolicy Hurghady",
+                "Sprzęt wysokiej jakości",
+                "Wieloletnie doświadczenie"
             ],
-            readMore: "Czytaj więcej",
-            yearsExperience: "Lat doświadczenia"
+            readMore: "Dowiedz się więcej",
+            yearsExperience: "lat doświadczenia"
         },
         services: {
-            tagline: "Nasze usługi",
+            tagline: "Nasza oferta",
             title: "Wycieczki i kursy",
             tripsTitle: "Wycieczki i ceny",
-            coursesTitle: "Kursy nurkowania",
+            coursesTitle: "Kursy nurkowania PADI",
             bookNow: "Zarezerwuj",
             trips: [
-                { title: "Snorkeling", desc: "Dwa przystanki łodzi, sprzęt do nurkowania z rurką, napoje i lunch wliczone." },
-                { title: "Nurkowanie wprowadzające", desc: "2 nurkowania, sprzęt do nurkowania, instruktor nurkowania, napoje i lunch wliczone." },
-                { title: "Nurkowie profesjonalni", desc: "2 nurkowania, butle i ciężarki, przewodnik nurkowy, napoje i lunch wliczone." },
-                { title: "Wycieczka z żółwiami Marsa Alam", desc: "Dwa nurkowania/snorkeling z żółwiami (transfer nie wliczony)." },
-                { title: "Dom delfinów", desc: "Dwa przystanki łodzi, aby pływać z delfinami, sprzęt do snorkelingu, napoje i lunch wliczone." }
+                { title: "Snorkeling", desc: "Dwa postoje łodzi na snorkeling, sprzęt do snorkelingu, napoje i lunch w cenie." },
+                { title: "Nurkowanie próbne", desc: "2 nurkowania z instruktorem, sprzęt nurkowy, napoje i lunch w cenie." },
+                { title: "Dla nurków z uprawnieniami", desc: "2 nurkowania, butle i balast, przewodnik nurkowy, napoje i lunch w cenie." },
+                { title: "Żółwie w Marsa Alam", desc: "Dwa wejścia do wody z żółwiami, snorkeling lub nurkowanie (transfer nie jest wliczony)." },
+                { title: "Dolphin House (Dom Delfinów)", desc: "Dwa postoje łodzi i pływanie z delfinami, sprzęt do snorkelingu, napoje i lunch w cenie." }
             ],
             courses: [
-                { title: "Nurek Open Water", desc: "Kompletny certyfikat PADI Open Water." },
-                { title: "PADI Advanced Open Water Diver", desc: "Zaawansowane umiejętności i specjalizacje nurkowania." },
-                { title: "PADI Emergency First Response", desc: "Szkolenie z reakcji ratunkowej." },
-                { title: "PADI Rescue Diver", desc: "Certyfikacja nurkowania ratunkowego." },
-                { title: "PADI Divemaster", desc: "Profesjonalny kurs divemaster." },
-                { title: "PADI Enriched Air (Nitrox) Diver", desc: "Certyfikacja nurkowania Nitrox." },
-                { title: "PADI Deep Diver", desc: "Specjalizacja nurkowania głębinowego." },
-                { title: "Kurs Bubblemaker", desc: "Kurs wprowadzający dla dzieci." }
+                { title: "PADI Open Water Diver", desc: "Pierwszy stopień nurkowy: pełny kurs PADI Open Water." },
+                { title: "PADI Advanced Open Water Diver", desc: "Kolejny stopień: nowe umiejętności i pierwsze specjalizacje." },
+                { title: "PADI Emergency First Response", desc: "Szkolenie z pierwszej pomocy w nagłych wypadkach." },
+                { title: "PADI Rescue Diver", desc: "Kurs nurka ratownika." },
+                { title: "PADI Divemaster", desc: "Pierwszy zawodowy stopień nurkowy." },
+                { title: "PADI Enriched Air (Nitrox) Diver", desc: "Uprawnienia do nurkowania na nitroksie." },
+                { title: "PADI Deep Diver", desc: "Specjalizacja do nurkowań głębokich." },
+                { title: "Kurs Bubblemaker", desc: "Pierwsze kroki pod wodą dla dzieci." }
             ]
         },
         booking: {
-            title1: "Gotowy do",
-            title2: "Rezerwacji?",
-            description: "Zarezerwuj wycieczkę nurkową lub kurs w Hurghadzie. Nasz formularz wysyła wiadomość WhatsApp bezpośrednio w celu potwierdzenia rezerwacji.",
+            title1: "Gotowi",
+            title2: "na nurkowanie?",
+            description: "Zarezerwuj wycieczkę lub kurs w Hurghadzie. Formularz otworzy WhatsApp z Twoją wiadomością, a rezerwację potwierdzimy właśnie tam.",
             location: "Lokalizacja",
             locationValue: "Hurghada, Egipt",
             contact: "Telefon / WhatsApp",
             formTitle: "Formularz rezerwacji",
-            name: "Imię",
+            name: "Imię i nazwisko",
             phone: "Telefon",
             whatsapp: "Numer WhatsApp",
             email: "E-mail",
             date: "Data",
-            program: "Wybierz program/wycieczkę",
+            program: "Wybierz wycieczkę lub kurs",
             message: "Wiadomość (opcjonalnie)",
-            submit: "Wyślij rezerwację WhatsApp"
+            submit: "Rezerwuj przez WhatsApp"
         },
         footer: {
-            description: "Odkryj nurkowanie w Hurghadzie z Bluecharm. Profesjonalne podwodne doświadczenia.",
-            contactTitle: "Informacje kontaktowe",
+            description: "Nurkowanie i snorkeling w Hurghadzie z Bluecharm Diving Center.",
+            contactTitle: "Kontakt",
             phone: "Telefon",
             email: "E-mail",
             location: "Lokalizacja",
-            followUs: "Śledź nas",
-            copyright: "© 2025 Bluecharm w Hurghadzie. Wszelkie prawa zastrzeżone."
+            followUs: "Obserwuj nas",
+            copyright: "© 2025 Bluecharm, Hurghada. Wszelkie prawa zastrzeżone."
         },
         floating: {
-            whatsapp: "Skontaktuj się z nami na WhatsApp",
-            email: "Wyślij nam e-mail"
+            whatsapp: "Napisz do nas na WhatsApp",
+            email: "Napisz do nas e-mail"
         }
     },
     ru: {
@@ -260,87 +260,87 @@ const translations = {
     },
     de: {
         nav: {
-            home: "Startseite",
-            about: "Warum wir",
-            services: "Ausflüge & Kurse",
-            booking: "Buchen"
+            home: "Start",
+            about: "Warum Bluecharm",
+            services: "Touren & Kurse",
+            booking: "Jetzt buchen"
         },
         hero: {
-            subtitle: "Entdecke Tauchen in Hurghada",
-            title1: "Genieße Unterwasser",
-            title2: "Erlebnis",
-            description: "Professionelles Tauchgeschäft in Hurghada. Präsentieren Sie Ausflüge und Tauchkurse mit einfacher Buchung.",
-            viewCourses: "Kurse / Ausflüge ansehen",
+            subtitle: "Abtauchen ins Rote Meer",
+            title1: "Tauchen & Schnorcheln",
+            title2: "in Hurghada",
+            description: "Bluecharm Diving Center nimmt Sie in Hurghada mit unter Wasser: Schnuppertauchen, Tauchausfahrten, Schnorcheltouren und PADI-Tauchkurse. Gebucht wird ganz einfach per WhatsApp.",
+            viewCourses: "Touren & Kurse ansehen",
             bookNow: "Jetzt buchen"
         },
         about: {
-            tagline: "Warum wir",
-            title1: "Professionelle Tauch",
-            title2: "Dienstleistungen",
-            description: "In Hurghada gelegen, bietet Bluecharm ein unvergessliches Unterwassererlebnis im Roten Meer. Entdecken Sie die Schönheit des Meereslebens mit unserem Expertenteam.",
+            tagline: "Warum Bluecharm",
+            title1: "Professionell tauchen",
+            title2: "im Roten Meer",
+            description: "Bluecharm Diving Center ist in Hurghada zu Hause und bietet Tauchen und Schnorcheln im Roten Meer. Mit unserem erfahrenen Team entdecken Sie die Vielfalt der Unterwasserwelt.",
             features: [
-                "Zertifizierte PADI-Instruktoren",
+                "PADI-zertifizierte Tauchlehrer",
                 "Kleine Gruppen",
-                "Beste Tauchplätze in Hurghada",
+                "Die besten Tauchplätze rund um Hurghada",
                 "Hochwertige Ausrüstung",
-                "Jahre der Erfahrung"
+                "Langjährige Erfahrung"
             ],
-            readMore: "Mehr lesen",
+            readMore: "Mehr erfahren",
             yearsExperience: "Jahre Erfahrung"
         },
         services: {
-            tagline: "Unsere Dienstleistungen",
-            title: "Ausflüge & Kurse",
-            tripsTitle: "Ausflüge & Preise",
-            coursesTitle: "Tauchkurse",
+            tagline: "Unser Angebot",
+            title: "Touren & Kurse",
+            tripsTitle: "Touren & Preise",
+            coursesTitle: "PADI-Tauchkurse",
             bookNow: "Buchen",
             trips: [
-                { title: "Schnorcheln", desc: "Zwei Bootsstopps, Schnorchelausrüstung, Getränke und Mittagessen inklusive." },
-                { title: "Einführungstauchgang", desc: "2 Tauchgänge, Tauchausrüstung, Tauchlehrer, Getränke und Mittagessen inklusive." },
-                { title: "Professionelle Taucher", desc: "2 Tauchgänge, Flaschen & Gewichte, Tauchführer, Getränke und Mittagessen inklusive." },
-                { title: "Schildkröten-Ausflug Marsa Alam", desc: "Zwei Schnorchel-/Tauchgänge mit Schildkröten (Transfer nicht inklusive)." },
-                { title: "Delfinhaus", desc: "Zwei Bootsstopps zum Schwimmen mit Delfinen, Schnorchelausrüstung, Getränke und Mittagessen inklusive." }
+                { title: "Schnorcheln", desc: "Zwei Schnorchelstopps vom Boot aus, Schnorchelausrüstung, Getränke und Mittagessen inklusive." },
+                { title: "Schnuppertauchen", desc: "2 Tauchgänge mit Tauchlehrer, Ausrüstung, Getränke und Mittagessen inklusive." },
+                { title: "Tauchausfahrt für Taucher", desc: "2 Tauchgänge, Flasche und Blei, Tauchguide, Getränke und Mittagessen inklusive." },
+                { title: "Schildkröten-Tour Marsa Alam", desc: "Zwei Schnorchel- oder Tauchgänge mit Meeresschildkröten (Transfer nicht inklusive)." },
+                { title: "Dolphin House (Delfinhaus)", desc: "Zwei Bootsstopps zum Schwimmen mit Delfinen, Schnorchelausrüstung, Getränke und Mittagessen inklusive." }
             ],
             courses: [
-                { title: "Open Water Diver", desc: "Vollständige PADI Open Water Zertifizierung." },
-                { title: "PADI Advanced Open Water Diver", desc: "Fortgeschrittene Tauchfähigkeiten und Spezialisierungen." },
-                { title: "PADI Emergency First Response", desc: "Notfallhilfe-Training." },
-                { title: "PADI Rescue Diver", desc: "Rettungstaucher-Zertifizierung." },
-                { title: "PADI Divemaster", desc: "Professioneller Divemaster-Kurs." },
-                { title: "PADI Enriched Air (Nitrox) Diver", desc: "Nitrox-Tauch-Zertifizierung." },
-                { title: "PADI Deep Diver", desc: "Tieftauch-Spezialisierung." },
-                { title: "Bubblemaker Kurs", desc: "Einführungskurs für Kinder." }
+                { title: "PADI Open Water Diver", desc: "Der klassische Tauchschein: die komplette PADI-Open-Water-Ausbildung." },
+                { title: "PADI Advanced Open Water Diver", desc: "Der nächste Schritt: mehr Können unter Wasser und erste Spezialgebiete." },
+                { title: "PADI Emergency First Response", desc: "Erste-Hilfe-Training für Notfälle." },
+                { title: "PADI Rescue Diver", desc: "Die Ausbildung zum Rettungstaucher." },
+                { title: "PADI Divemaster", desc: "Der Einstieg ins professionelle Tauchen." },
+                { title: "PADI Enriched Air (Nitrox) Diver", desc: "Das Brevet für Tauchgänge mit Nitrox." },
+                { title: "PADI Deep Diver", desc: "Spezialkurs für tiefere Tauchgänge." },
+                { title: "Bubblemaker-Kurs", desc: "Der Schnupperkurs für Kinder." }
             ]
         },
         booking: {
-            title1: "Bereit zu",
-            title2: "Buchen?",
-            description: "Buchen Sie Ihren Tauchausflug oder Kurs in Hurghada. Unser Formular sendet eine WhatsApp-Nachricht direkt zur Bestätigung Ihrer Buchung.",
-            location: "Standort",
+            title1: "Lust auf",
+            title2: "Meer?",
+            description: "Buchen Sie Ihre Tauch- oder Schnorcheltour oder Ihren Kurs in Hurghada. Das Formular öffnet WhatsApp mit Ihrer Anfrage, und dort bestätigen wir Ihre Buchung.",
+            location: "Ort",
             locationValue: "Hurghada, Ägypten",
             contact: "Anruf / WhatsApp",
-            formTitle: "Buchungsformular",
+            formTitle: "Buchungsanfrage",
             name: "Name",
             phone: "Telefon",
             whatsapp: "WhatsApp-Nummer",
             email: "E-Mail",
             date: "Datum",
-            program: "Programm/Ausflug auswählen",
+            program: "Tour oder Kurs wählen",
             message: "Nachricht (optional)",
-            submit: "WhatsApp-Buchung senden"
+            submit: "Per WhatsApp buchen"
         },
         footer: {
-            description: "Entdecken Sie Tauchen in Hurghada mit Bluecharm. Professionelle Unterwassererlebnisse.",
-            contactTitle: "Kontaktinformationen",
+            description: "Tauchen und Schnorcheln in Hurghada mit Bluecharm Diving Center.",
+            contactTitle: "Kontakt",
             phone: "Telefon",
             email: "E-Mail",
-            location: "Standort",
+            location: "Ort",
             followUs: "Folgen Sie uns",
-            copyright: "© 2025 Bluecharm in Hurghada. Alle Rechte vorbehalten."
+            copyright: "© 2025 Bluecharm, Hurghada. Alle Rechte vorbehalten."
         },
         floating: {
-            whatsapp: "Kontaktieren Sie uns auf WhatsApp",
-            email: "Senden Sie uns eine E-Mail"
+            whatsapp: "Schreiben Sie uns auf WhatsApp",
+            email: "Schreiben Sie uns eine E-Mail"
         }
     }
 };
@@ -356,7 +356,8 @@ const LANGUAGES = [
    GLOBAL STATE
    =================================== */
 
-let currentLang = 'en';
+// The page says its own language: / is English, /de/ German, /pl/ Polish (Russian still switches in place)
+let currentLang = translations[document.documentElement.lang] ? document.documentElement.lang : 'en';
 let selectedProgram = '';
 
 /* ===================================
@@ -527,7 +528,7 @@ function initLanguageSelector() {
     languageOptionsDesktop.forEach(option => {
         option.addEventListener('click', function () {
             const lang = this.getAttribute('data-lang');
-            updateLanguage(lang);
+            switchLanguage(lang);
             languageMenuDesktop.classList.remove('show');
         });
     });
@@ -543,9 +544,16 @@ function initLanguageSelector() {
     const languageSelectMobile = document.getElementById('language-select-mobile');
 
     languageSelectMobile.addEventListener('change', function () {
-        updateLanguage(this.value);
+        switchLanguage(this.value);
         closeMobileMenu();
     });
+}
+
+// English, German and Polish have their own address for Google; Russian has none yet, so it switches in place
+const LANG_PAGES = { en: '/', de: '/de/', pl: '/pl/' };
+function switchLanguage(lang) {
+    if (LANG_PAGES[lang] && location.pathname !== LANG_PAGES[lang]) location.href = LANG_PAGES[lang];
+    else updateLanguage(lang);
 }
 
 function updateLanguage(lang) {
@@ -688,7 +696,7 @@ function renderServices() {
                 tripsPrices[idx].price,
                 tripImages[idx],
                 `trip-${idx}`,
-                trip.title + ' - ' + tripsPrices[idx].price
+                translations.en.services.trips[idx].title + ' - ' + tripsPrices[idx].price
             );
             tripsGrid.appendChild(card);
         });
@@ -705,7 +713,7 @@ function renderServices() {
                 coursesPrices[idx].price,
                 courseImages[idx],
                 `course-${idx}`,
-                course.title + ' - ' + coursesPrices[idx].price
+                translations.en.services.courses[idx].title + ' - ' + coursesPrices[idx].price
             );
             coursesGrid.appendChild(card);
         });
