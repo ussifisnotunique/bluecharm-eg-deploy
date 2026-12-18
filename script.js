@@ -91,13 +91,13 @@ const translations = {
     pl: {
         nav: {
             home: "Start",
-            about: "Dlaczego Bluecharm",
-            services: "Wycieczki i kursy",
+            about: "O nas",
+            services: "Oferta",
             booking: "Zarezerwuj"
         },
         hero: {
             subtitle: "Odkryj podwodny świat Morza Czerwonego",
-            title1: "Nurkowanie i snorkeling",
+            title1: "Nurkowanie",
             title2: "w Hurghadzie",
             description: "Bluecharm Diving Center zabierze Cię pod wodę w Hurghadzie: nurkowanie próbne, nurkowania z łodzi, snorkeling i kursy PADI. Rezerwacja przez WhatsApp.",
             viewCourses: "Zobacz wycieczki i kursy",
@@ -261,9 +261,9 @@ const translations = {
     de: {
         nav: {
             home: "Start",
-            about: "Warum Bluecharm",
+            about: "Über uns",
             services: "Touren & Kurse",
-            booking: "Jetzt buchen"
+            booking: "Buchen"
         },
         hero: {
             subtitle: "Abtauchen ins Rote Meer",
