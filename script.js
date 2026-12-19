@@ -624,6 +624,16 @@ function getNestedProperty(obj, path) {
 
 function initFloatingButtons() {
     updateFloatingTooltips();
+    // Every plain WhatsApp link (floating button, footer) opens with a greeting that names the page.
+    document.querySelectorAll('a[href="https://wa.me/201065940203"]').forEach(a => {
+        a.href += `?text=${encodeURIComponent(`Hi Bluecharm! 👋 ${viaPage()}`)}`;
+    });
+}
+
+// The page a WhatsApp enquiry came from, so website enquiries can be counted per language
+// (search WhatsApp for "bluecharm-eg.com"). The guest can still delete it before sending.
+function viaPage() {
+    return `(via ${location.hostname.replace(/^www\./, '')}${location.pathname})`;
 }
 
 function updateFloatingTooltips() {
@@ -816,7 +826,7 @@ function initBookingForm() {
         const program = formData.get('program');
         const message = formData.get('message');
 
-        const whatsappMessage = `Hello, I want to book ${program} on ${date}. Name: ${name}, Phone: ${phone}, WhatsApp: ${whatsapp}, Email: ${email}, Message: ${message}`;
+        const whatsappMessage = `Hello, I want to book ${program} on ${date}. Name: ${name}, Phone: ${phone}, WhatsApp: ${whatsapp}, Email: ${email}, Message: ${message} ${viaPage()}`;
 
         const whatsappUrl = `https://wa.me/201065940203?text=${encodeURIComponent(whatsappMessage)}`;
         window.open(whatsappUrl, '_blank');
