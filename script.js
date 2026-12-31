@@ -8,7 +8,12 @@ const translations = {
             home: "Home",
             about: "Why Choose Us",
             services: "Trips & Courses",
+            guides: "Blog",
             booking: "Book Now"
+        },
+        guides: {
+            tagline: "Good to know",
+            title: "Guides & Tips"
         },
         hero: {
             subtitle: "Discover Scuba Diving in Hurghada",
@@ -93,7 +98,12 @@ const translations = {
             home: "Start",
             about: "O nas",
             services: "Oferta",
+            guides: "Blog",
             booking: "Zarezerwuj"
+        },
+        guides: {
+            tagline: "Warto wiedzieć",
+            title: "Poradniki"
         },
         hero: {
             subtitle: "Odkryj podwodny świat Morza Czerwonego",
@@ -178,7 +188,12 @@ const translations = {
             home: "Главная",
             about: "Почему мы",
             services: "Туры и курсы",
+            guides: "Блог",
             booking: "Забронировать"
+        },
+        guides: {
+            tagline: "Полезно знать",
+            title: "Статьи и советы"
         },
         hero: {
             subtitle: "Откройте для себя дайвинг в Хургаде",
@@ -263,7 +278,12 @@ const translations = {
             home: "Start",
             about: "Über uns",
             services: "Touren & Kurse",
+            guides: "Blog",
             booking: "Buchen"
+        },
+        guides: {
+            tagline: "Gut zu wissen",
+            title: "Ratgeber & Tipps"
         },
         hero: {
             subtitle: "Abtauchen ins Rote Meer",
